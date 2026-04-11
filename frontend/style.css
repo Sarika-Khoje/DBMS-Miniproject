@@ -45,10 +45,24 @@ button {
 }
 
 button:hover {
-    background: #5a67d8;
+    background: #6e7be3;
 }
 
 li {
-    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px;
     border-bottom: 1px solid #eee;
 }
+
+/* 🔥 Small clean delete button */
+.delete-btn {
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    width: auto;
+    transition: 0.1s;
+}
+
